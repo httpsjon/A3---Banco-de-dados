@@ -9,7 +9,7 @@ Projeto prático desenvolvido para a **Avaliação A3** da disciplina de Banco d
 * `docs/` — Diagrama Entidade-Relacionamento (DER) e Relatório Técnico em PDF.
 
 ## 📐 Modelo Entidade-Relacionamento (DER)
-![Diagrama Entidade-Relacionamento](docs/der_workbench.png)
+![Diagrama Entidade-Relacionamento](files/der_workbench.png)
 
 ## 🚀 Como executar o banco de dados
 1. Abra o **DBeaver** ou **MySQL Workbench** conectado a um servidor MySQL/MariaDB.
